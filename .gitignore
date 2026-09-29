@@ -1,4 +1,19 @@
+
+# Dataset
+data/
+data.zip
+
+# Trained model checkpoints
 checkpoints/
+*.pt
+*.pth
+
+# TensorBoard logs
 runs/
-*.zip
+
+# Python cache
 __pycache__/
+*.pyc
+
+# OS files
+.DS_Store
