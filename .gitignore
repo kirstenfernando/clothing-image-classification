@@ -1,0 +1,4 @@
+checkpoints/
+runs/
+*.zip
+__pycache__/
